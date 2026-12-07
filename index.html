@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Allround Guide · 올라운드 가이드</title>
+<meta name="description" content="A travel app where a friendly local guide plans the trip with you, keeps you on time during the trip, and turns it into a photo book afterwards.">
+<style>
+  :root { --ink: #1d2b45; --soft: #5b6678; --line: #e3e8ef; --sky: #eef4f8; --red: #c8372d; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Pretendard", "Apple SD Gothic Neo", "Noto Sans KR", system-ui, sans-serif; color: var(--ink); background: #fff; line-height: 1.6; }
+  main { max-width: 640px; margin: 0 auto; padding: 56px 24px 72px; }
+  .faces { display: flex; gap: 10px; margin-bottom: 28px; }
+  .faces img { width: 64px; height: 64px; border-radius: 50%; object-fit: cover; object-position: top; background: var(--sky); border: 3px solid #fff; box-shadow: 0 0 0 1px var(--line); }
+  h1 { font-size: 40px; line-height: 1.15; margin: 0 0 6px; letter-spacing: -0.02em; }
+  h1 small { display: block; font-size: 18px; font-weight: 600; color: var(--soft); letter-spacing: 0; margin-top: 8px; }
+  .lead { font-size: 19px; margin: 24px 0 8px; }
+  .en { color: var(--soft); font-size: 15px; margin: 0; }
+  .bubble { margin: 36px 0; padding: 18px 20px; background: var(--sky); border-radius: 18px 18px 18px 4px; font-size: 17px; }
+  .bubble b { color: var(--red); margin-right: 6px; }
+  h2 { font-size: 15px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--red); margin: 48px 0 12px; }
+  ol { list-style: none; padding: 0; margin: 0; counter-reset: step; }
+  ol li { counter-increment: step; padding: 16px 0 16px 44px; border-top: 1px solid var(--line); position: relative; }
+  ol li::before { content: counter(step); position: absolute; left: 0; top: 16px; width: 28px; height: 28px; border-radius: 50%; background: var(--ink); color: #fff; font-size: 14px; font-weight: 700; display: grid; place-items: center; }
+  ol li b { display: block; font-size: 17px; }
+  ol li span { display: block; color: var(--soft); font-size: 15px; }
+  .city { width: 100%; border-radius: 18px; margin-top: 48px; display: block; }
+  ul.facts { padding: 0; list-style: none; margin: 0; }
+  ul.facts li { padding: 10px 0; border-top: 1px solid var(--line); font-size: 15px; }
+  footer { margin-top: 56px; color: var(--soft); font-size: 13px; }
+</style>
+</head>
+<body>
+<main>
+  <div class="faces" aria-hidden="true">
+    <img src="img/korea-1.avif" alt="">
+    <img src="img/japan-3.avif" alt="">
+    <img src="img/asia-2.avif" alt="">
+    <img src="img/europe-1.avif" alt="">
+  </div>
+  <h1>올라운드 가이드<small>Allround Guide</small></h1>
+  <p class="lead">나라마다 현지 가이드가 여행을 같이 짜고, 여행 중엔 옆에서 챙기고, 다녀오면 사진책으로 남겨 주는 여행 앱.</p>
+  <p class="en">A travel app where a friendly local guide plans the trip with you, keeps you on time during the trip, and turns it into a photo book afterwards.</p>
+
+  <p class="bubble"><b>가이드</b>12시엔 점심이에요. 11시 40분에 나서면 걸어서 20분, 여유 있게 도착해요.</p>
+
+  <h2>여행 처음부터 끝까지 · From planning to memories</h2>
+  <ol>
+    <li><b>상담 · Plan</b><span>날짜·행선지·가는 사람만 말하면 가이드가 하루 일정을 짜요. 비행기를 고르면 시각이 자동으로 들어가요. — Tell the guide where and when; pick a flight and the times fill in.</span></li>
+    <li><b>준비 · Prepare</b><span>챙길 것과 살 것(항공권·숙소·유심·보험)을 비교해서 고르기 쉽게 보여 줘요. — Packing list and side-by-side choices for flights, hotels, eSIM and insurance.</span></li>
+    <li><b>여행 중 · On the trip</b><span>지금 할 일, 다음 일정, 언제 나서야 하는지, 대중교통 길찾기. 인터넷이 끊겨도 일정은 보여요. — What now, what next, when to leave and transit directions, even offline.</span></li>
+    <li><b>기록 · Remember</b><span>하루 한 줄과 사진이 모여 사진책이 되고, 다음 여행자에게 다녀온 곳을 알려 줄 수 있어요. — Daily notes and photos become a photo book and tips for the next traveler.</span></li>
+  </ol>
+
+  <img class="city" src="img/city-busan.avif" alt="여행지 그림 · Illustration of a travel city">
+
+  <h2>지금 · Status</h2>
+  <ul class="facts">
+    <li>안드로이드 앱, 가족·지인과 시험 중 — Android app, in private testing</li>
+    <li>한국어 · English · 日本語 · 简体中文 · 繁體中文</li>
+    <li>항공권·숙소 등은 앱이 비교해 보여 주고, 구매는 각 판매처에서 — The app compares; booking happens on the provider's site</li>
+  </ul>
+
+  <footer>© 2026 Allround Guide</footer>
+</main>
+</body>
+</html>
